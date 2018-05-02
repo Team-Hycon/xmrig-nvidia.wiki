@@ -2,7 +2,7 @@
 ### CUDA 8
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit gcc-5 g++-5 libmicrohttpd-dev
-git clone https://bitbucket.org/glosfer/miner-nvidia.git
+git clone https://github.com/team-hycon/xmrig-nvidia.git
 cd miner-nvidia
 mkdir build
 cd build
@@ -15,7 +15,7 @@ Follow instructions on https://developer.nvidia.com/cuda-downloads to install CU
 After:
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev
-git clone https://bitbucket.org/glosfer/miner-nvidia.git
+git clone https://github.com/team-hycon/xmrig-nvidia.git
 cd xmrig-nvidia
 mkdir build
 cd build
@@ -26,7 +26,7 @@ make
 ## Ubuntu 16.04 Xenial Xerus
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev nvidia-cuda-dev nvidia-cuda-toolkit libmicrohttpd-dev
-git clone https://bitbucket.org/glosfer/miner-nvidia.git
+git clone https://github.com/team-hycon/xmrig-nvidia.git
 cd miner-nvidia
 mkdir build
 cd build

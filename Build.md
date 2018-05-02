@@ -1,2 +1,2 @@
-* [Windows](https://bitbucket.org/glosfer/miner-nvidia/wiki/Windows-Build)
-* [Ubuntu](https://bitbucket.org/glosfer/miner-nvidia/wiki/Ubuntu-Build)
+* [Windows](https://github.com/team-hycon/xmrig-nvidia/wiki/Windows-Build)
+* [Ubuntu](https://github.com/team-hycon/xmrig-nvidia/wiki/Ubuntu-Build)
